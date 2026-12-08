@@ -1,0 +1,122 @@
+.mobile-drawer {
+  inset: 0;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: auto;
+  max-block-size: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: hidden;
+}
+
+.mobile-drawer:modal {
+  overscroll-behavior: contain;
+}
+
+.mobile-drawer::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(8 26 51 / 0.45);
+  backdrop-filter: blur(0.125rem);
+  animation: drawer-backdrop-in 220ms ease-out both;
+}
+
+.mobile-drawer.is-closing::backdrop {
+  animation: drawer-backdrop-out 220ms ease-in both;
+}
+
+.mobile-drawer__sheet {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  inline-size: min(84dvw, 20rem);
+  block-size: 100dvh;
+  max-block-size: 100dvh;
+  margin-inline-start: auto;
+  background: var(--surface-card);
+  border-inline-start: 1px solid var(--border);
+  border-start-start-radius: var(--radius-lg);
+  border-end-start-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  animation: drawer-in 220ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.mobile-drawer.is-closing .mobile-drawer__sheet {
+  animation: drawer-out 220ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+
+.mobile-drawer__head {
+  display: flex;
+  min-block-size: 4rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-inline: 1.25rem;
+  border-block-end: 1px solid var(--border);
+}
+
+.mobile-drawer__brand {
+  color: var(--heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.mobile-drawer__nav {
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  padding: 1rem 0.75rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.mobile-drawer__link {
+  display: flex;
+  min-block-size: 2.75rem;
+  align-items: center;
+  gap: 0.75rem;
+  padding-inline: 0.875rem;
+  border-radius: var(--radius-sm);
+  color: var(--heading);
+  font-weight: 500;
+  transition: background-color 150ms ease-out, color 150ms ease-out;
+}
+
+.mobile-drawer__link:hover,
+.mobile-drawer__link.is-current {
+  background: var(--primary-tint);
+  color: var(--on-primary-tint);
+}
+
+.mobile-drawer__actions {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border-block-start: 1px solid var(--border);
+}
+
+@keyframes drawer-in {
+  from {
+    translate: 100% 0;
+  }
+}
+
+@keyframes drawer-out {
+  to {
+    translate: 100% 0;
+  }
+}
+
+@keyframes drawer-backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes drawer-backdrop-out {
+  to {
+    opacity: 0;
+  }
+}

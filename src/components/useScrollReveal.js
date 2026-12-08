@@ -5,7 +5,11 @@ import { useEffect } from 'react'
 export default function useScrollReveal() {
   useEffect(() => {
     const els = document.querySelectorAll('.reveal')
-    if (!('IntersectionObserver' in window)) {
+    const prefersReducedMotion =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
       els.forEach((el) => el.classList.add('is-visible'))
       return
     }
@@ -18,7 +22,7 @@ export default function useScrollReveal() {
           }
         })
       },
-      { threshold: 0.12, rootMargin: '0px 0px -60px 0px' }
+      { threshold: 0.05, rootMargin: '0px 0px -24px 0px' }
     )
     els.forEach((el) => io.observe(el))
     return () => io.disconnect()

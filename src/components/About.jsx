@@ -1,27 +1,45 @@
-import { summary, education } from '../data'
-import '../styles/About.css'
+import { education, projects, skills, summary } from '../data'
+import Icon from './Icon'
+import SectionHeading from './SectionHeading'
+import '../styles/AboutStitch.css'
 
 export default function About() {
+  const currentEducation = education[0]
+
   return (
-    <section id="about" className="section">
+    <section id="about" className="about portfolio-section">
       <div className="container">
-        <header className="section__head reveal">
-          <span className="section__tag">About</span>
-          <h2 className="section__title">A little about me</h2>
-        </header>
-
         <div className="about__grid">
-          <p className="about__text reveal">{summary}</p>
+          <div className="about__copy reveal">
+            <SectionHeading>About me</SectionHeading>
+            <div className="about__body">
+              <p className="about__text">{summary}</p>
+              {currentEducation ? (
+                <p className="about__text">
+                  Currently pursuing a {currentEducation.degree} at{' '}
+                  {currentEducation.institution} ({currentEducation.period}), while
+                  building practical frontend web projects.
+                </p>
+              ) : null}
+            </div>
+          </div>
 
-          <div className="about__edu reveal">
-            <h3 className="about__subtitle">Education</h3>
-            {education.map((e) => (
-              <div key={e.degree} className="about__edu-card">
-                <span className="about__period">{e.period}</span>
-                <h4 className="about__degree">{e.degree}</h4>
-                <p className="about__institution">{e.institution}</p>
-              </div>
-            ))}
+          <div className="about__highlights reveal" aria-label="Portfolio highlights">
+            <article className="about__highlight">
+              <Icon name="projects" />
+              <strong>{projects.filter((project) => project.live).length} live projects</strong>
+              <span>Production builds</span>
+            </article>
+            <article className="about__highlight">
+              <Icon name="code" />
+              <strong>React.js</strong>
+              <span>Core focus</span>
+            </article>
+            <article className="about__highlight">
+              <Icon name="device" />
+              <strong>{skills.Frontend?.length || 0} frontend skills</strong>
+              <span>Responsive development</span>
+            </article>
           </div>
         </div>
       </div>

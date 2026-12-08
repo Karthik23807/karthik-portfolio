@@ -1,0 +1,70 @@
+.about {
+  border-block-start: 1px solid var(--border);
+}
+
+.about__grid {
+  display: grid;
+  gap: clamp(2rem, 6vw, 4rem);
+}
+
+.about__copy .section-heading {
+  margin-block-end: 1.25rem;
+}
+
+.about__body {
+  display: grid;
+  gap: 1rem;
+}
+
+.about__text {
+  max-inline-size: 40rem;
+  color: var(--body);
+  text-wrap: pretty;
+}
+
+.about__highlights {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.about__highlight {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.about__highlight svg {
+  margin-block-end: 0.25rem;
+  color: var(--primary);
+}
+
+.about__highlight strong {
+  color: var(--heading);
+  font-size: 0.875rem;
+}
+
+.about__highlight span {
+  color: var(--body);
+  font-size: 0.8125rem;
+}
+
+@media (min-width: 48rem) {
+  .about__highlights {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 70rem) {
+  .about__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(28rem, 1fr);
+    align-items: center;
+  }
+}
