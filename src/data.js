@@ -7,7 +7,7 @@ export const personal = {
   phone: "8072859076",
   linkedin: "https://www.linkedin.com/in/karthiks8072859076/",
   github: "https://github.com/Karthik23807",
-  avatar: "/avatar.jpg",
+  avatar: "/Karthik.jpg",
 };
 
 export const summary = `Motivated Web and App Development enthusiast with hands-on experience in building responsive and user-friendly applications using HTML, CSS, JavaScript, React.js, and Material UI. Familiar with Git, GitHub, Vite, NPM, Vercel, and Netlify. Passionate about learning modern technologies, developing practical solutions, and contributing to innovative IT projects.`;
@@ -24,7 +24,6 @@ export const experience = [];
 
 export const skills = {
   Frontend: ["HTML5", "CSS3", "JavaScript", "React.js", "Material UI"],
-  Languages: ["JavaScript"],
   Tools: ["Git", "GitHub", "VS Code", "Vite", "NPM", "Vercel", "Netlify"],
 };
 
@@ -32,18 +31,46 @@ export const projects = [
   {
     title: "Calculator",
     description:
-      "A responsive web calculator for performing basic arithmetic operations with a simple and user-friendly interface. Solved responsive layout challenges to ensure the calculator works properly across desktop and mobile screen sizes.",
+      "A responsive web calculator for performing basic arithmetic operations (+, -, *, /) with a simple, user-friendly interface across desktop and mobile screen sizes.",
+    highlights: [
+      {
+        label: "Purpose & Features:",
+        detail:
+          "Supports two-operand arithmetic (+, -, *, /) with dedicated number/operator inputs, a Calculate action, and instant result output.",
+      },
+      {
+        label: "Implementation:",
+        detail:
+          "Built with HTML5, CSS3, and JavaScript, adapting the input controls from a horizontal desktop layout to a stacked mobile layout.",
+      },
+    ],
     tech: ["HTML5", "CSS3", "JavaScript"],
     live: "https://karthikcalculator.netlify.app/",
-    github: "", // no repo provided
+    github: "",
+    previewDesktop: "/projects/calculator-desktop.jpg",
+    previewMobile: "/projects/calculator-mobile.jpg",
   },
   {
-    title: "VISAL FURNITURE",
+    title: "VISAL Furniture",
     description:
-      "A responsive e-commerce website for showcasing furniture products with a modern and user-friendly shopping interface. Implemented responsive product layouts and React-based navigation to provide a consistent experience across different screen sizes.",
+      "A responsive e-commerce website for showcasing furniture products with a search bar, hero showcase, and modern shopping interface across screen sizes.",
+    highlights: [
+      {
+        label: "Purpose & Features:",
+        detail:
+          "Showcases furniture collections with product search, featured hero banner, and quick navigation to special offers.",
+      },
+      {
+        label: "Implementation:",
+        detail:
+          "Built with React.js, JavaScript, HTML5, and CSS3, implementing responsive product layouts and React-based navigation.",
+      },
+    ],
     tech: ["HTML5", "CSS3", "JavaScript", "React.js"],
     live: "https://visalfurniture.netlify.app/",
-    github: "", // no repo provided
+    github: "",
+    previewDesktop: "/projects/visal-furniture-desktop.jpg",
+    previewMobile: "/projects/visal-furniture-mobile.jpg",
   },
 ];
 
@@ -54,6 +81,6 @@ export const navLinks = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
-  { label: "Education", href: "#timeline" },
+  { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },
 ];

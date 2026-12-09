@@ -1,0 +1,55 @@
+.skills {
+  border-block-start: 1px solid var(--border);
+}
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1.5rem;
+}
+
+.skills__card {
+  display: grid;
+  align-content: start;
+  gap: 1.25rem;
+  min-block-size: 100%;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-card);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 150ms ease-out, box-shadow 150ms ease-out;
+}
+
+.skills__card:hover {
+  border-color: var(--primary);
+  box-shadow: 0 0.5rem 1.5rem rgb(11 37 69 / 0.1);
+}
+
+.skills__card-title {
+  color: var(--heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.skills__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills__chip {
+  display: inline-flex;
+  min-block-size: 2.25rem;
+  align-items: center;
+  gap: 0.5rem;
+  padding-inline: 0.875rem;
+  border-radius: 999px;
+  background: var(--primary-tint);
+  color: var(--on-primary-tint);
+  font-size: 0.875rem;
+  font-weight: 600;
+}

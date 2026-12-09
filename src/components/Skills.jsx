@@ -1,31 +1,36 @@
 import { skills } from '../data'
-import '../styles/Skills.css'
+import Icon from './Icon'
+import SectionHeading from './SectionHeading'
+import '../styles/SkillsStitch.css'
 
 export default function Skills() {
   const groups = Object.entries(skills)
   if (!groups.length) return null
 
   return (
-    <section id="skills" className="section section--alt">
+    <section id="skills" className="skills portfolio-section">
       <div className="container">
-        <header className="section__head reveal">
-          <span className="section__tag">Skills</span>
-          <h2 className="section__title">Technologies I work with</h2>
-        </header>
+        <div className="reveal">
+          <SectionHeading>Skills and tools</SectionHeading>
+        </div>
 
-        <div className="skills__grid">
-          {groups.map(([category, items]) => (
-            <div key={category} className="skills__card reveal">
-              <h3 className="skills__card-title">{category}</h3>
-              <ul className="skills__list">
-                {items.map((s) => (
-                  <li key={s} className="badge">
-                    {s}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+        <div className="skills__grid reveal">
+          {groups.map(([category, items]) => {
+            const iconName = category === 'Tools' ? 'tool' : 'code'
+            return (
+              <article key={category} className="skills__card">
+                <h3 className="skills__card-title">{category}</h3>
+                <ul className="skills__list">
+                  {items.map((s) => (
+                    <li key={s} className="skills__chip">
+                      <Icon name={iconName} size={15} />
+                      {s}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            )
+          })}
         </div>
       </div>
     </section>

@@ -1,5 +1,6 @@
 import { education, experience } from '../data'
-import '../styles/Timeline.css'
+import SectionHeading from './SectionHeading'
+import '../styles/TimelineStitch.css'
 
 export default function Timeline() {
   const items = [
@@ -20,21 +21,21 @@ export default function Timeline() {
   if (!items.length) return null
 
   return (
-    <section id="timeline" className="section section--alt">
+    <section id="education" className="timeline-section portfolio-section">
       <div className="container">
-        <header className="section__head reveal">
-          <span className="section__tag">Timeline</span>
-          <h2 className="section__title">Education &amp; Experience</h2>
-        </header>
+        <div className="reveal">
+          <SectionHeading>Education</SectionHeading>
+        </div>
 
-        <ol className="timeline">
+        <ol className="timeline reveal">
           {items.map((item, i) => (
-            <li key={i} className="timeline__item reveal">
+            <li key={item.title + item.period + i} className="timeline__item">
               <div className="timeline__dot" aria-hidden="true" />
               <div className="timeline__card">
-                <span className="timeline__badge">{item.type}</span>
-                <span className="timeline__period">{item.period}</span>
-                <h3 className="timeline__title">{item.title}</h3>
+                <header className="timeline__card-head">
+                  <h3 className="timeline__title">{item.title}</h3>
+                  <span className="timeline__period">{item.period}</span>
+                </header>
                 <p className="timeline__subtitle">{item.subtitle}</p>
               </div>
             </li>

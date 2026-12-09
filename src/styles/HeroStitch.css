@@ -1,0 +1,193 @@
+.hero {
+  overflow: clip;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(18rem, 0.85fr);
+  align-items: center;
+  gap: clamp(2.5rem, 7vw, 5rem);
+}
+
+.hero__content {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero__copy {
+  display: grid;
+  gap: 0.75rem;
+  max-inline-size: 41rem;
+}
+
+.hero__eyebrow {
+  color: var(--primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.hero__title {
+  color: var(--heading);
+  font-size: clamp(2rem, 1.2rem + 3.2vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.hero__intro {
+  max-inline-size: 38rem;
+  color: var(--body);
+  font-size: 1rem;
+  text-wrap: pretty;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero__socials a {
+  display: grid;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-card);
+  color: var(--heading);
+  transition: border-color 150ms ease-out, color 150ms ease-out;
+}
+
+.hero__socials a:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.hero__visual {
+  position: relative;
+  display: grid;
+  min-block-size: clamp(20rem, 34vw, 25rem);
+  place-items: center;
+  isolation: isolate;
+}
+
+.hero__backdrop {
+  position: absolute;
+  inset: 1.5rem;
+  z-index: -1;
+  border-radius: var(--radius-lg);
+  background: var(--primary-tint);
+}
+
+.hero__portrait {
+  inline-size: min(100%, 20rem);
+  aspect-ratio: 1 / 1;
+  margin: 0;
+  overflow: clip;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.hero__portrait img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+.hero__chip {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.875rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-card);
+  box-shadow: var(--shadow-sm);
+  color: var(--heading);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.hero__chip svg {
+  color: var(--primary);
+}
+
+.hero__chip--top {
+  inset-block-start: 2rem;
+  inset-inline-start: -0.25rem;
+}
+
+.hero__chip--bottom {
+  inset-block-end: 2rem;
+  inset-inline-end: -0.25rem;
+}
+
+@media (max-width: 52rem) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__visual {
+    order: -1;
+    inline-size: min(100%, 24rem);
+    min-block-size: 18rem;
+    margin-inline: auto;
+  }
+
+  .hero__content {
+    text-align: center;
+  }
+
+  .hero__copy,
+  .hero__actions,
+  .hero__socials {
+    justify-content: center;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 32rem) {
+  .hero__actions {
+    display: grid;
+  }
+
+  .hero__actions .button {
+    inline-size: 100%;
+  }
+
+  .hero__visual {
+    inline-size: min(100%, 18rem);
+    min-block-size: 17rem;
+  }
+
+  .hero__portrait {
+    inline-size: 15rem;
+  }
+
+  .hero__backdrop {
+    inset: 1rem;
+  }
+
+  .hero__chip--top {
+    inset-inline-start: 0;
+  }
+
+  .hero__chip--bottom {
+    inset-inline-end: 0;
+  }
+}

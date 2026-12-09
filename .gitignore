@@ -5,3 +5,10 @@ dist-ssr
 .DS_Store
 .vscode/*
 !.vscode/extensions.json
+
+# Local portfolio reports - do not upload to GitHub
+PORTFOLIO_ANALYSIS_REPORT.md
+PORTFOLIO_COMPLETION_REPORT.md
+
+# Original Google Stitch exports - keep locally only
+src/stitch_frontend_developer_portfolio_system/
