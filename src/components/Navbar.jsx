@@ -1,28 +1,44 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, useSyncExternalStore } from 'react'
 import { navLinks, personal } from '../data'
 import Icon from './Icon'
 import MobileNavDrawer from './MobileNavDrawer'
 import '../styles/NavbarStitch.css'
 
+const THEME_EVENT = 'portfolio-theme-change'
+
+function subscribeTheme(callback) {
+  window.addEventListener('storage', callback)
+  window.addEventListener(THEME_EVENT, callback)
+  return () => {
+    window.removeEventListener('storage', callback)
+    window.removeEventListener(THEME_EVENT, callback)
+  }
+}
+
+function getThemeSnapshot() {
+  try {
+    return localStorage.getItem('theme') === 'dark' ? 'dark' : 'light'
+  } catch {
+    return 'light'
+  }
+}
+
+function getThemeServerSnapshot() {
+  return 'light'
+}
+
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [activeSection, setActiveSection] = useState('home')
-  const [theme, setTheme] = useState(() => {
-    try {
-      return localStorage.getItem('theme') || 'light'
-    } catch {
-      return 'light'
-    }
-  })
+  const theme = useSyncExternalStore(
+    subscribeTheme,
+    getThemeSnapshot,
+    getThemeServerSnapshot
+  )
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme
-    try {
-      localStorage.setItem('theme', theme)
-    } catch {
-      // Ignore storage errors in restricted browsing modes.
-    }
   }, [theme])
 
   useEffect(() => {
@@ -74,8 +90,15 @@ export default function Navbar() {
   }, [])
 
   const closeMenu = () => setOpen(false)
-  const toggleTheme = () =>
-    setTheme((current) => (current === 'light' ? 'dark' : 'light'))
+  const toggleTheme = () => {
+    const nextTheme = theme === 'light' ? 'dark' : 'light'
+    try {
+      localStorage.setItem('theme', nextTheme)
+    } catch {
+      // Ignore storage errors in restricted browsing modes.
+    }
+    window.dispatchEvent(new Event(THEME_EVENT))
+  }
 
   return (
     <>

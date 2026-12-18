@@ -1,10 +1,12 @@
 .project-showcase {
+  overflow-x: clip;
   background: var(--showcase);
   color: var(--showcase-body);
 }
 
 .project-showcase__inner {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
 }
 
@@ -214,10 +216,15 @@
 
 .project-showcase__details {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 2rem;
   inline-size: min(100%, 56rem);
   margin-inline: auto;
   animation: project-enter 300ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.project-showcase__details[hidden] {
+  display: none;
 }
 
 .project-showcase__overview,

@@ -21,11 +21,6 @@ export default function ProjectShowcase({ projects }) {
   if (!projects.length) return null
 
   const activeProject = projects[activeIndex]
-  const highlights = activeProject.highlights?.length
-    ? activeProject.highlights
-    : [{ label: 'Tech stack:', detail: activeProject.tech.join(', ') }]
-  const hasLiveUrl = isValidHttpUrl(activeProject.live)
-  const hasGithubUrl = isValidHttpUrl(activeProject.github)
 
   const move = (delta) => {
     setActiveIndex((current) => (current + delta + projects.length) % projects.length)
@@ -124,56 +119,71 @@ export default function ProjectShowcase({ projects }) {
           ))}
         </div>
 
-        <div className="project-showcase__details" key={activeProject.title + '-details'}>
-          <div className="project-showcase__overview">
-            <h3>{activeProject.title}</h3>
-            {highlights.map((item, index) => (
-              <Fragment key={item.label}>
-                {index > 0 ? (
-                  <div className="project-showcase__divider" aria-hidden="true" />
-                ) : null}
-                <p>
-                  <strong>{item.label}</strong> {item.detail}
-                </p>
-              </Fragment>
-            ))}
-          </div>
+        {projects.map((project, index) => {
+          const isCurrent = index === activeIndex
+          const projectHighlights = project.highlights?.length
+            ? project.highlights
+            : [{ label: 'Tech stack:', detail: project.tech.join(', ') }]
+          const projectHasLiveUrl = isValidHttpUrl(project.live)
+          const projectHasGithubUrl = isValidHttpUrl(project.github)
 
-          <div className="project-showcase__content">
-            {hasLiveUrl || hasGithubUrl ? (
-              <div className="project-showcase__links">
-                {hasLiveUrl ? (
-                  <a
-                    href={activeProject.live}
-                    className="button button--showcase"
-                    target="_blank"
-                    rel="noreferrer noopener"
-                  >
-                    <Icon name="external" size={18} />
-                    Live project
-                  </a>
-                ) : null}
-                {hasGithubUrl ? (
-                  <a
-                    href={activeProject.github}
-                    className="button button--showcase"
-                    target="_blank"
-                    rel="noreferrer noopener"
-                  >
-                    <Icon name="github" size={18} />
-                    Source code
-                  </a>
-                ) : null}
+          return (
+            <div
+              className="project-showcase__details"
+              key={isCurrent ? `${project.title}-details-active` : `${project.title}-details`}
+              hidden={!isCurrent}
+            >
+              <div className="project-showcase__overview">
+                <h3>{project.title}</h3>
+                {projectHighlights.map((item, itemIndex) => (
+                  <Fragment key={item.label}>
+                    {itemIndex > 0 ? (
+                      <div className="project-showcase__divider" aria-hidden="true" />
+                    ) : null}
+                    <p>
+                      <strong>{item.label}</strong> {item.detail}
+                    </p>
+                  </Fragment>
+                ))}
               </div>
-            ) : null}
-            <p className="project-showcase__description">{activeProject.description}</p>
-            <ul className="project-showcase__tags" aria-label={activeProject.title + ' technologies'}>
-              {activeProject.tech.map((technology) => (
-                <li key={technology}>{technology}</li>
-              ))}
-            </ul>
-          </div>
-        </div>
+
+              <div className="project-showcase__content">
+                {projectHasLiveUrl || projectHasGithubUrl ? (
+                  <div className="project-showcase__links">
+                    {projectHasLiveUrl ? (
+                      <a
+                        href={project.live}
+                        className="button button--showcase"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
+                        <Icon name="external" size={18} />
+                        Live project
+                      </a>
+                    ) : null}
+                    {projectHasGithubUrl ? (
+                      <a
+                        href={project.github}
+                        className="button button--showcase"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
+                        <Icon name="github" size={18} />
+                        Source code
+                      </a>
+                    ) : null}
+                  </div>
+                ) : null}
+                <p className="project-showcase__description">{project.description}</p>
+                <ul className="project-showcase__tags" aria-label={project.title + ' technologies'}>
+                  {project.tech.map((technology) => (
+                    <li key={technology}>{technology}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          )
+        })}
       </div>
     </section>
   )

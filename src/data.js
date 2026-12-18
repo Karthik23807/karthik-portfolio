@@ -49,6 +49,10 @@ export const projects = [
     github: "",
     previewDesktop: "/projects/calculator-desktop.jpg",
     previewMobile: "/projects/calculator-mobile.jpg",
+    previewDesktopAlt:
+      "Karthik Calculator desktop view showing horizontal number and operator inputs above a calculate button and result field",
+    previewMobileAlt:
+      "Karthik Calculator mobile view showing stacked arithmetic input fields, calculate button, and result field",
   },
   {
     title: "VISAL Furniture",
@@ -71,6 +75,10 @@ export const projects = [
     github: "",
     previewDesktop: "/projects/visal-furniture-desktop.jpg",
     previewMobile: "/projects/visal-furniture-mobile.jpg",
+    previewDesktopAlt:
+      "Visal Furniture desktop homepage featuring a top search bar and hero banner with a green sofa and View Special Offers button",
+    previewMobileAlt:
+      "Visal Furniture mobile homepage featuring a stacked header search bar, hero banner, and View Special Offers button",
   },
 ];
 

@@ -70,7 +70,6 @@
   }
 
   body {
-    min-inline-size: 20rem;
     margin: 0;
     background: var(--surface);
     color: var(--body);
@@ -112,6 +111,10 @@
   :focus-visible {
     outline: 0.1875rem solid var(--primary);
     outline-offset: 0.1875rem;
+  }
+
+  [hidden] {
+    display: none !important;
   }
 
   ::selection {
@@ -287,9 +290,12 @@
   }
 
   .reveal {
+    transition: opacity 500ms ease-out, translate 500ms ease-out;
+  }
+
+  .reveal.is-hidden {
     opacity: 0;
     translate: 0 1.375rem;
-    transition: opacity 500ms ease-out, translate 500ms ease-out;
   }
 
   .reveal.is-visible {
@@ -313,7 +319,8 @@
       transition-duration: 0.01ms !important;
     }
 
-    .reveal {
+    .reveal,
+    .reveal.is-hidden {
       opacity: 1;
       translate: none;
     }

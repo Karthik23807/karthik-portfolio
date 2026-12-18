@@ -5,6 +5,11 @@ export default function DevicePreview({ project, type }) {
   const rawSource = isPhone ? project.previewMobile : project.previewDesktop
   const source = typeof rawSource === 'string' ? rawSource.trim() : ''
   const label = isPhone ? 'Mobile preview' : 'Desktop preview'
+  const customAlt = isPhone ? project.previewMobileAlt : project.previewDesktopAlt
+  const altText =
+    typeof customAlt === 'string' && customAlt.trim()
+      ? customAlt.trim()
+      : `${project.title} ${label.toLowerCase()}`
 
   return (
     <div className={'device-preview device-preview--' + type}>
@@ -23,7 +28,7 @@ export default function DevicePreview({ project, type }) {
           {source ? (
             <img
               src={source}
-              alt={project.title + ' ' + label.toLowerCase()}
+              alt={altText}
               width={isPhone ? 327 : 1024}
               height={isPhone ? 634 : 477}
               loading="lazy"

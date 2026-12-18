@@ -5,6 +5,7 @@
 
 .contact-section__grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: clamp(2.5rem, 6vw, 4rem);
 }
 
@@ -57,6 +58,7 @@
 
 .contact-section__form {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.25rem;
   padding: clamp(1.25rem, 3vw, 2rem);
   border: 1px solid var(--showcase-border);

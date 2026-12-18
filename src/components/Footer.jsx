@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__inner">
         <p className="footer__copy">
-          &copy; {new Date().getFullYear()} {personal.name}. All rights reserved.
+          &copy; <span suppressHydrationWarning>{new Date().getFullYear()}</span> {personal.name}. All rights reserved.
         </p>
 
         <nav className="footer__nav" aria-label="Footer">
