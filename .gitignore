@@ -12,3 +12,4 @@ PORTFOLIO_COMPLETION_REPORT.md
 
 # Original Google Stitch exports - keep locally only
 src/stitch_frontend_developer_portfolio_system/
+dist-server/
