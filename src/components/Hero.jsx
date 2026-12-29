@@ -4,12 +4,12 @@ import '../styles/HeroStitch.css'
 
 export default function Hero() {
   return (
-    <section id="home" className="hero portfolio-section">
+    <section id="home" className="hero portfolio-section" aria-labelledby="hero-heading">
       <div className="container hero__inner">
         <div className="hero__content reveal">
           <div className="hero__copy">
             <p className="hero__eyebrow">{personal.role}</p>
-            <h1 className="hero__title">Hi, I&apos;m {personal.name}</h1>
+            <h1 id="hero-heading" className="hero__title">Hi, I&apos;m {personal.name}</h1>
             <p className="hero__intro">{personal.intro}</p>
           </div>
 

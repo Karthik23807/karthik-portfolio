@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404: Page Not Found — Karthik S</title>
+    <meta
+      name="description"
+      content="The requested page could not be found on Karthik S's Frontend Developer portfolio."
+    />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#0e7c86" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --surface: #f8fafc;
+        --surface-card: #ffffff;
+        --heading: #0b2545;
+        --body: #475569;
+        --border: #e2e8f0;
+        --primary: #0e7c86;
+        --primary-hover: #0b626a;
+        --on-primary: #ffffff;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --surface: #07182e;
+          --surface-card: #0e2645;
+          --heading: #e6eef8;
+          --body: #b6c7d9;
+          --border: #234568;
+          --primary: #2dd4bf;
+          --primary-hover: #6ee7d7;
+          --on-primary: #062032;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+        background: var(--surface);
+        color: var(--body);
+        font-family: "Inter", system-ui, sans-serif;
+        line-height: 1.625;
+      }
+
+      main {
+        width: min(100%, 34rem);
+        padding: 2.25rem;
+        border: 1px solid var(--border);
+        border-radius: 0.75rem;
+        background: var(--surface-card);
+      }
+
+      .eyebrow {
+        margin: 0 0 0.5rem;
+        color: var(--primary);
+        font-size: 0.875rem;
+        font-weight: 600;
+      }
+
+      h1 {
+        margin: 0 0 0.75rem;
+        color: var(--heading);
+        font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+        line-height: 1.2;
+      }
+
+      p {
+        margin: 0 0 1.5rem;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 2.75rem;
+        padding: 0.625rem 1.25rem;
+        border-radius: 0.5rem;
+        font-size: 0.875rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .button-primary {
+        background: var(--primary);
+        color: var(--on-primary);
+      }
+
+      .button-primary:hover {
+        background: var(--primary-hover);
+      }
+
+      .button-secondary {
+        border: 1px solid var(--border);
+        color: var(--heading);
+      }
+
+      .button-secondary:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">404 Error</p>
+      <h1>Page not found</h1>
+      <p>
+        The page you requested does not exist on Karthik S&apos;s portfolio. You
+        can return to the homepage or jump directly to projects and contact
+        details.
+      </p>
+      <nav class="actions" aria-label="Recovery navigation">
+        <a class="button-primary" href="/">Back to home</a>
+        <a class="button-secondary" href="/#projects">View projects</a>
+        <a class="button-secondary" href="/#contact">Contact</a>
+      </nav>
+    </main>
+  </body>
+</html>

@@ -1,4 +1,4 @@
-import { education, projects, skills, summary } from '../data'
+import { education, personal, projects, skills, summary } from '../data'
 import Icon from './Icon'
 import SectionHeading from './SectionHeading'
 import '../styles/AboutStitch.css'
@@ -7,20 +7,24 @@ export default function About() {
   const currentEducation = education[0]
 
   return (
-    <section id="about" className="about portfolio-section">
+    <section id="about" className="about portfolio-section" aria-labelledby="about-heading">
       <div className="container">
         <div className="about__grid">
           <div className="about__copy reveal">
-            <SectionHeading>About me</SectionHeading>
+            <SectionHeading id="about-heading">About me</SectionHeading>
             <div className="about__body">
-              <p className="about__text">{summary}</p>
-              {currentEducation ? (
+              <div className="about__who">
+                <h3 className="about__subheading">Who am I?</h3>
                 <p className="about__text">
-                  Currently pursuing a {currentEducation.degree} at{' '}
-                  {currentEducation.institution} ({currentEducation.period}), while
-                  building practical frontend web projects.
+                  {personal.name} is a {personal.role} based in {personal.location},
+                  building responsive web applications with React.js, JavaScript,
+                  HTML5, and CSS3.
+                  {currentEducation
+                    ? ` Currently pursuing a ${currentEducation.degree} at ${currentEducation.institution} (${currentEducation.period}).`
+                    : ''}
                 </p>
-              ) : null}
+              </div>
+              <p className="about__text">{summary}</p>
             </div>
           </div>
 

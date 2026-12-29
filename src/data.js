@@ -1,8 +1,9 @@
 export const personal = {
   name: "Karthik S",
-  role: "Frontend Developer | Web Development",
+  role: "Frontend Developer",
+  location: "Trichy, Tamil Nadu, India",
   intro:
-    "Motivated Web and App Development enthusiast with hands-on experience building responsive and user-friendly applications with React.js, JavaScript, HTML5 and CSS3.",
+    "Frontend Developer and engineering student in Trichy, Tamil Nadu, India, building responsive and user-friendly web applications with React.js, JavaScript, HTML5, and CSS3.",
   email: "karthiks55771@gmail.com",
   phone: "8072859076",
   linkedin: "https://www.linkedin.com/in/karthiks8072859076/",
@@ -24,7 +25,7 @@ export const experience = [];
 
 export const skills = {
   Frontend: ["HTML5", "CSS3", "JavaScript", "React.js", "Material UI"],
-  Tools: ["Git", "GitHub", "VS Code", "Vite", "NPM", "Vercel", "Netlify"],
+  Tools: ["Git", "GitHub", "Vite", "NPM", "Vercel", "Netlify"],
 };
 
 export const projects = [
@@ -34,14 +35,23 @@ export const projects = [
       "A responsive web calculator for performing basic arithmetic operations (+, -, *, /) with a simple, user-friendly interface across desktop and mobile screen sizes.",
     highlights: [
       {
-        label: "Purpose & Features:",
+        label: "Problem:",
         detail:
-          "Supports two-operand arithmetic (+, -, *, /) with dedicated number/operator inputs, a Calculate action, and instant result output.",
+          "Providing quick two-operand arithmetic (+, -, *, /) in the browser with inputs that stay clear and usable on both wide desktop screens and narrow mobile viewports.",
       },
       {
-        label: "Implementation:",
+        label: "Role:",
         detail:
-          "Built with HTML5, CSS3, and JavaScript, adapting the input controls from a horizontal desktop layout to a stacked mobile layout.",
+          "Frontend Developer — built the UI layout, arithmetic calculation logic, and responsive CSS styling.",
+      },
+      {
+        label: "Tech used:",
+        detail: "HTML5, CSS3, and JavaScript.",
+      },
+      {
+        label: "Outcome:",
+        detail:
+          "Deployed live on Netlify (karthikcalculator.netlify.app), adapting controls from a horizontal desktop layout to a stacked mobile layout with instant calculation output.",
       },
     ],
     tech: ["HTML5", "CSS3", "JavaScript"],
@@ -60,14 +70,23 @@ export const projects = [
       "A responsive e-commerce website for showcasing furniture products with a search bar, hero showcase, and modern shopping interface across screen sizes.",
     highlights: [
       {
-        label: "Purpose & Features:",
+        label: "Problem:",
         detail:
-          "Showcases furniture collections with product search, featured hero banner, and quick navigation to special offers.",
+          "Presenting furniture collections online so visitors can search products, explore featured offers, and browse comfortably on desktop, tablet, and mobile devices.",
       },
       {
-        label: "Implementation:",
+        label: "Role:",
         detail:
-          "Built with React.js, JavaScript, HTML5, and CSS3, implementing responsive product layouts and React-based navigation.",
+          "Frontend Developer — built the responsive product showcase layouts, top search header, hero banner, and React-based navigation, and tested across browsers and screen sizes.",
+      },
+      {
+        label: "Tech used:",
+        detail: "HTML5, CSS3, JavaScript, and React.js.",
+      },
+      {
+        label: "Outcome:",
+        detail:
+          "Deployed live on Netlify (visalfurniture.netlify.app) with consistent responsive layouts across desktop and mobile screen sizes.",
       },
     ],
     tech: ["HTML5", "CSS3", "JavaScript", "React.js"],
@@ -79,6 +98,34 @@ export const projects = [
       "Visal Furniture desktop homepage featuring a top search bar and hero banner with a green sofa and View Special Offers button",
     previewMobileAlt:
       "Visal Furniture mobile homepage featuring a stacked header search bar, hero banner, and View Special Offers button",
+  },
+];
+
+export const faqs = [
+  {
+    question: "Who is Karthik S?",
+    answer:
+      "Karthik S is a Frontend Developer based in Trichy, Tamil Nadu, India, currently pursuing a Bachelor of Engineering (B.E.) in Civil Engineering at SRM TRP Engineering College, Trichy (2024 – 2028).",
+  },
+  {
+    question: "What does Karthik S do?",
+    answer:
+      "He designs and builds responsive, user-friendly web applications across desktop, tablet, and mobile screens. Open to internships, freelance work and frontend roles.",
+  },
+  {
+    question: "What frontend skills and tools does Karthik S use?",
+    answer:
+      "His frontend skills include HTML5, CSS3, JavaScript, React.js, and Material UI, alongside workflow and deployment tools such as Git, GitHub, VS Code, Vite, NPM, Vercel, and Netlify.",
+  },
+  {
+    question: "What projects has Karthik S built?",
+    answer:
+      "He has built and deployed two live web projects on Netlify: Calculator (a responsive two-operand arithmetic app built with HTML5, CSS3, and JavaScript) and VISAL Furniture (a responsive furniture e-commerce showcase built with React.js, JavaScript, HTML5, and CSS3).",
+  },
+  {
+    question: "How can you contact Karthik S?",
+    answer:
+      "You can reach him by email at karthiks55771@gmail.com, by phone at 8072859076, through the contact form on this page, or via his GitHub and LinkedIn profiles.",
   },
 ];
 

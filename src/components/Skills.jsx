@@ -8,10 +8,10 @@ export default function Skills() {
   if (!groups.length) return null
 
   return (
-    <section id="skills" className="skills portfolio-section">
+    <section id="skills" className="skills portfolio-section" aria-labelledby="skills-heading">
       <div className="container">
         <div className="reveal">
-          <SectionHeading>Skills and tools</SectionHeading>
+          <SectionHeading id="skills-heading">Skills and tools</SectionHeading>
         </div>
 
         <div className="skills__grid reveal">

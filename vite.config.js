@@ -71,6 +71,7 @@ function prerenderSsgPlugin() {
 }
 
 export default defineConfig({
+  appType: 'mpa',
   plugins: [react(), prerenderSsgPlugin()],
   server: { port: 5173, open: true },
 })

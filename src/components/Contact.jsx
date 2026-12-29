@@ -75,13 +75,13 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="contact-section portfolio-section">
+    <section id="contact" className="contact-section portfolio-section" aria-labelledby="contact-heading">
       <div className="container contact-section__grid">
         <div className="contact-section__details reveal">
-          <SectionHeading light>Let&apos;s work together</SectionHeading>
+          <SectionHeading id="contact-heading" light>Let&apos;s work together</SectionHeading>
           <p className="contact-section__intro">
-            Have a project or opportunity? Drop me a message. I&apos;m open to
-            frontend roles and collaborations.
+            Have a project or opportunity? Drop me a message. Open to
+            internships, freelance work and frontend roles.
           </p>
 
           <div className="contact-section__methods">
@@ -101,6 +101,7 @@ export default function Contact() {
               className="button button--showcase"
               target="_blank"
               rel="noreferrer noopener"
+              aria-label={`GitHub profile for ${personal.name}`}
             >
               <Icon name="github" size={18} />
               GitHub
@@ -110,6 +111,7 @@ export default function Contact() {
               className="button button--showcase"
               target="_blank"
               rel="noreferrer noopener"
+              aria-label={`LinkedIn profile for ${personal.name}`}
             >
               <Icon name="linkedin" size={18} />
               LinkedIn

@@ -17,6 +17,18 @@
   gap: 1rem;
 }
 
+.about__who {
+  display: grid;
+  gap: 0.375rem;
+}
+
+.about__subheading {
+  color: var(--heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
 .about__text {
   max-inline-size: 40rem;
   color: var(--body);

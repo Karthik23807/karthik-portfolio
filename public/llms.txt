@@ -1,0 +1,37 @@
+# Karthik S
+
+> Frontend Developer and B.E. Civil Engineering student based in Trichy, Tamil Nadu, India, building responsive, user-friendly web applications with React.js, JavaScript, HTML5, and CSS3.
+
+## Profile
+
+- **Name:** Karthik S
+- **Role:** Frontend Developer
+- **Location:** Trichy, Tamil Nadu, India
+- **Availability:** Open to internships, freelance work and frontend roles
+- **Education:** Bachelor of Engineering (B.E.) — Civil Engineering, SRM TRP Engineering College, Trichy (2024 – 2028)
+- **Website:** https://karthikpro.vercel.app/
+- **Email:** karthiks55771@gmail.com
+- **Phone:** 8072859076
+- **GitHub:** https://github.com/Karthik23807
+- **LinkedIn:** https://www.linkedin.com/in/karthiks8072859076/
+- **Resume:** https://karthikpro.vercel.app/Karthik-Resume.pdf
+
+## Skills & Tools
+
+- **Frontend:** HTML5, CSS3, JavaScript, React.js, Material UI
+- **Tools:** Git, GitHub, VS Code, Vite, NPM, Vercel, Netlify
+
+## Projects
+
+- [Calculator](https://karthikcalculator.netlify.app/): A responsive two-operand arithmetic web calculator (+, -, *, /) built with HTML5, CSS3, and JavaScript, adapting controls from a horizontal desktop layout to a stacked mobile layout and deployed on Netlify.
+- [VISAL Furniture](https://visalfurniture.netlify.app/): A responsive furniture e-commerce storefront built with React.js, JavaScript, HTML5, and CSS3 featuring a product search bar, hero showcase, and React-based navigation, deployed on Netlify.
+
+## Key Sections
+
+- [Home](https://karthikpro.vercel.app/#home): Overview, introduction, resume download, and social links
+- [About](https://karthikpro.vercel.app/#about): Who Karthik S is, background, and portfolio highlights
+- [Skills & Tools](https://karthikpro.vercel.app/#skills): Frontend technologies and development workflow tools
+- [Projects](https://karthikpro.vercel.app/#projects): Live project demos with desktop and mobile previews
+- [Education](https://karthikpro.vercel.app/#education): Academic background at SRM TRP Engineering College, Trichy
+- [FAQ](https://karthikpro.vercel.app/#faq): Answers about role, skills, projects, and contact options
+- [Contact](https://karthikpro.vercel.app/#contact): Direct email, phone, social links, and contact form

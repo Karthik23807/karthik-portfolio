@@ -156,6 +156,7 @@ export default function ProjectShowcase({ projects }) {
                         className="button button--showcase"
                         target="_blank"
                         rel="noreferrer noopener"
+                        aria-label={`Live project: ${project.title}`}
                       >
                         <Icon name="external" size={18} />
                         Live project
@@ -167,6 +168,7 @@ export default function ProjectShowcase({ projects }) {
                         className="button button--showcase"
                         target="_blank"
                         rel="noreferrer noopener"
+                        aria-label={`Source code: ${project.title}`}
                       >
                         <Icon name="github" size={18} />
                         Source code

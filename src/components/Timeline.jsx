@@ -21,10 +21,10 @@ export default function Timeline() {
   if (!items.length) return null
 
   return (
-    <section id="education" className="timeline-section portfolio-section">
+    <section id="education" className="timeline-section portfolio-section" aria-labelledby="education-heading">
       <div className="container">
         <div className="reveal">
-          <SectionHeading>Education</SectionHeading>
+          <SectionHeading id="education-heading">Education</SectionHeading>
         </div>
 
         <ol className="timeline reveal">
