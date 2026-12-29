@@ -29,21 +29,21 @@ Live URL: [https://karthikpro.vercel.app/](https://karthikpro.vercel.app/)
 
 ```text
 Portfolio/
-├── index.html                    # HTML entry point, SEO meta tags, JSON-LD, Google Fonts
-├── package.json                  # Dependencies and npm scripts
-├── vite.config.js                # Vite configuration (port 5173, React plugin)
-├── eslint.config.js              # ESLint flat configuration
+├── index.html                   
+├── package.json                 
+├── vite.config.js               
+├── eslint.config.js              
 ├── public/
-│   ├── Karthik-Resume.pdf        # Downloadable resume
-│   ├── Karthik.jpg               # Profile portrait
-│   ├── favicon.svg               # Site favicon
-│   ├── robots.txt                # Crawler rules and sitemap reference
-│   ├── sitemap.xml               # XML sitemap for production URL
-│   └── projects/                 # Desktop and mobile project preview images
+│   ├── Karthik-Resume.pdf       
+│   ├── Karthik.jpg             
+│   ├── favicon.svg         
+│   ├── robots.txt                
+│   ├── sitemap.xml             
+│   └── projects/               
 └── src/
-    ├── main.jsx                  # React root mount and global stylesheet import
-    ├── App.jsx                   # Main layout assembling all portfolio sections
-    ├── data.js                   # Personal info, summary, education, skills, projects, navLinks
+    ├── main.jsx            
+    ├── App.jsx               
+    ├── data.js                 
     ├── components/
     │   ├── About.jsx
     │   ├── Contact.jsx
@@ -60,7 +60,7 @@ Portfolio/
     │   ├── Timeline.jsx
     │   └── useScrollReveal.js
     └── styles/
-        ├── stitch.css            # Base tokens, light/dark themes, shared utilities & layers
+        ├── stitch.css            
         ├── NavbarStitch.css
         ├── MobileNavDrawer.css
         ├── HeroStitch.css
